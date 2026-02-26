@@ -1,4 +1,4 @@
-//WEB AUTOMATION PROJECT TO VERIFIES & VALIDATES ELEMENTS OF AN INVENTORY FORM ON NDOSI WEBSITE
+WEB AUTOMATION PROJECT TO VERIFIES & VALIDATES ELEMENTS OF AN INVENTORY FORM ON NDOSI WEBSITE
 
 USING SELENIUM WEB DRIVER & TESTNG FRAMEWORKS
 
@@ -8,10 +8,13 @@ The correct flow is to start at the login page, perform authentication, and then
 
 Here is a clean, structured way to build this in Java using the Page Object Model.
 
+
+
 1. Project Setup & Dependencies
+
 The Java project includes the necessary Selenium and TestNG/JUnit dependencies using Maven
 
-/**
+
  <dependencies>
         <!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
         <dependency>
@@ -32,6 +35,6 @@ The Java project includes the necessary Selenium and TestNG/JUnit dependencies u
         
   </dependencies>
   
-**/
+
     
 
